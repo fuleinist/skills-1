@@ -1,0 +1,19 @@
+{
+  "name": "mattpocock-skills",
+  "owner": {
+    "name": "Matt Pocock",
+    "url": "https://mattpocock.com"
+  },
+  "metadata": {
+    "description": "Skills for Real Engineers — small, composable AI agent skills for TDD, code review, architecture, skill creation, and more. Based on decades of engineering experience.",
+    "version": "1.0.0",
+    "repository": "https://github.com/mattpocock/skills"
+  },
+  "plugins": [
+    {
+      "name": "mattpocock-skills",
+      "description": "Skills for Real Engineers — TDD, code review, architecture, skill creation, and more. Straight from Matt Pocock's .claude directory.",
+      "source": "./"
+    }
+  ]
+}
